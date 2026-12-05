@@ -1,31 +1,31 @@
-<h1 align="center">Xin chào, mình là Đức 👋</h1>
-<p align="center"><b>Sinh viên AIoT</b> · Hệ thống nhúng · Thị giác máy tính · Web full-stack</p>
+<h1 align="center">Hi, I'm Đức 👋</h1>
+<p align="center"><b>AIoT Student</b> · Embedded Systems · Computer Vision · Full-stack Web</p>
 
 ---
 
-### 🙋 Về mình
+### 🙋 About me
 
-- 🔌 Mình thích những dự án mà **AI gặp phần cứng**: từ camera, model nhận diện đến vi điều khiển và động cơ.
-- 🧠 Đang học **Edge AI / TinyML**, đưa model chạy trực tiếp trên ESP32.
-- 🌐 Biết làm web full-stack (React, Express, MongoDB) để xây dashboard cho thiết bị IoT.
-- 🎯 Mục tiêu: làm các hệ thống AIoT hoàn chỉnh **cảm biến → thiết bị biên → cloud → dashboard**.
+- 🔌 I enjoy projects where **AI meets hardware**: from cameras and recognition models to microcontrollers and motors.
+- 🧠 Currently learning **Edge AI / TinyML** to run models directly on the ESP32.
+- 🌐 I build full-stack web apps (React, Express, MongoDB) and use them as dashboards for IoT devices.
+- 🎯 Goal: build complete AIoT systems, **sensor → edge device → cloud → dashboard**.
 
-### 🚀 Dự án nổi bật
+### 🚀 Featured projects
 
-| Dự án | Mô tả | Công nghệ |
+| Project | Description | Tech |
 |---|---|---|
-| ♻️ [**ESP32 Smart Bin**](https://github.com/takebin207/ESP32_Smart_Bin) | Thùng rác tự phân loại rác hữu cơ / vô cơ bằng AI. Camera nhận diện, ESP32-S3 điều khiển servo gạt rác, có web dashboard theo dõi trực tiếp. | ESP32-S3, C++, PyTorch, Keras, OpenCV, Flask |
-| 🏠 [**Nhà Trọ Xanh**](https://github.com/takebin207/Nhom7_LTW_CuoiKy_v1.1) | Web quản lý nhà trọ (bài tập lớn môn Lập trình Web, làm theo nhóm). | React, Redux Toolkit, Express 5, MongoDB, JWT, TypeScript |
+| ♻️ [**ESP32 Smart Bin**](https://github.com/takebin207/ESP32_Smart_Bin) | AI-powered bin that sorts organic and inorganic waste. A camera classifies the waste, an ESP32-S3 drives a servo to sort it, and a web dashboard shows live monitoring. | ESP32-S3, C++, PyTorch, Keras, OpenCV, Flask |
+| 🏠 [**Nhà Trọ Xanh**](https://github.com/takebin207/Nhom7_LTW_CuoiKy_v1.1) | Rental-room management web app (team final project for the Web Programming course). | React, Redux Toolkit, Express 5, MongoDB, JWT, TypeScript |
 
-### 🛠️ Công nghệ
+### 🛠️ Tech stack
 
-**Nhúng & IoT**<br>
+**Embedded & IoT**<br>
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
 ![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-**AI & Thị giác máy tính**<br>
+**AI & Computer Vision**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
@@ -40,6 +40,6 @@
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-### 🌱 Đang tìm hiểu
+### 🌱 Currently exploring
 
 `TinyML` · `TensorFlow Lite Micro` · `MQTT` · `FreeRTOS` · `ESP32-CAM`
